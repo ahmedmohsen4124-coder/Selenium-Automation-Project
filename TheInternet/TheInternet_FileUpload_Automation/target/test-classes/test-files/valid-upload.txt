@@ -1,0 +1,1 @@
+This is a sample text file used by the Selenium file upload test.\n
